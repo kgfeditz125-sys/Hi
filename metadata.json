@@ -1,0 +1,6 @@
+{
+  "name": "Rankers Academy",
+  "description": "Official website for Rankers Academy under the guidance of Javed Sir in Mahisouri Jamui. Comprehensive coaching for Classes 6-10 with persistent fee management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
